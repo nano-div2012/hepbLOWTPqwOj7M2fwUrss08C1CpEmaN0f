@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Foto blur",
+  "packageName": "com.web2apk.fotoblurtp4x",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "audio",
+    "location",
+    "wifi_state"
+  ]
 }
